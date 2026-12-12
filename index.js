@@ -9,7 +9,7 @@ import jwt from 'jsonwebtoken'
 import nodemailer from 'nodemailer'
 import svgCaptcha from 'svg-captcha'
 import { OAuth2Client } from 'google-auth-library'
-import { initialProducts } from '../src/db/products.js'
+import { initialProducts } from './seed.js'
 
 const dir = path.dirname(fileURLToPath(import.meta.url))
 const FILE = path.join(process.env.DATA_DIR || dir, 'data.json')
@@ -34,7 +34,7 @@ if (db.currency !== 'uzs') {
   db.orders.forEach((o) => { o.total = conv(o.total); o.subtotal = conv(o.subtotal); o.discount = conv(o.discount); o.ship = 0; o.items.forEach((i) => (i.price = conv(i.price))) })
   db.currency = 'uzs'
 }
-const save = () => fs.writeFileSync(FILE, JSON.stringify(db, null, 2))
+const save = () => { try { fs.writeFileSync(FILE, JSON.stringify(db, null, 2)) } catch (e) { console.error('Не удалось сохранить data.json (диск только для чтения?):', e.message) } }
 const staff = [[E.ADMIN_EMAIL || 'admin@axsery.uz', E.ADMIN_PASSWORD || 'admin123', 'admin', 'Admin', ''],
   ...[1, 2, 3].map((i) => [`support${i}@axsery.uz`, E.SUPPORT_PASSWORD || 'support123', 'support', `Оператор ${i}`, E[`SUPPORT${i}_TG`] || ''])]
 const adm = db.users.find((u) => u.login === 'admin' && u.role === 'admin')
