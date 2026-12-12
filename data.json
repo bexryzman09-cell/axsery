@@ -1,0 +1,338 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "PROTECT Трико",
+      "category": "Трико",
+      "price": 199,
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#111111",
+          "img": "/one.jpg"
+        }
+      ],
+      "img": "/one.jpg",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "badge": "NEW",
+      "material": "Плотный футер, 380 г/м²",
+      "description": "Широкие трико с контрастными лампасами и принтом PROTECT. Свободный крой, резинка и затяжки на щиколотке."
+    },
+    {
+      "id": 2,
+      "name": "ABBORENCE Лонгслив",
+      "category": "Лонгсливы",
+      "price": 99,
+      "colors": [
+        {
+          "name": "Белый",
+          "hex": "#f5f5f5",
+          "img": "/two.jpg"
+        }
+      ],
+      "img": "/two.jpg",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "material": "100% хлопок, 260 г/м²",
+      "description": "Белый лонгслив с голубым принтом ABBORENCE на спине и звездой на рукаве."
+    },
+    {
+      "id": 3,
+      "name": "Зипка Dragon",
+      "category": "Зипки",
+      "price": 269,
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#111111",
+          "img": "/three.jpg"
+        }
+      ],
+      "img": "/three.jpg",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "badge": "HOT",
+      "material": "Футер с начёсом, 420 г/м²",
+      "description": "Зип-худи с графикой драконов на плечах и нашивкой на кармане."
+    },
+    {
+      "id": 4,
+      "name": "SP5DER Худи",
+      "category": "Худи",
+      "price": 99,
+      "colors": [
+        {
+          "name": "Серый",
+          "hex": "#a3a3a3",
+          "img": "/four.jpg"
+        }
+      ],
+      "img": "/four.jpg",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "material": "Футер с начёсом, 400 г/м²",
+      "description": "Серое худи SP5DER с объёмным пенным принтом: звёзды и логотип."
+    },
+    {
+      "id": 5,
+      "name": "Зипка в клетку",
+      "category": "Зипки",
+      "price": 179,
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#111111",
+          "img": "/five-dark.jpg"
+        },
+        {
+          "name": "Белый",
+          "hex": "#f5f5f5",
+          "img": "/five-ligth.jpg"
+        }
+      ],
+      "img": "/five-dark.jpg",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "badge": "NEW",
+      "material": "Футер + хлопковая фланель",
+      "description": "Зип-худи со вставкой из клетчатой фланели под капюшоном. Два цвета: тёмный и светлый."
+    },
+    {
+      "id": 6,
+      "name": "ARC'TERYX Перчатки",
+      "category": "Аксессуары",
+      "price": 199,
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#111111",
+          "img": "/Six.jpg"
+        }
+      ],
+      "img": "/Six.jpg",
+      "sizes": [
+        "ONE SIZE"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "material": "Софтшелл, флисовая изнанка",
+      "description": "Тёплые чёрные перчатки с логотипом ARC'TERYX. Подходят для сенсорных экранов."
+    },
+    {
+      "id": 7,
+      "name": "CORTEIZ Куртка",
+      "category": "Куртки",
+      "price": 199,
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#111111",
+          "img": "/seven.jpg"
+        }
+      ],
+      "img": "/seven.jpg",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 9,
+      "cargo": true,
+      "badge": "HOT",
+      "material": "Нейлон, пуховой наполнитель",
+      "description": "Чёрный пуховик с капюшоном и жёлтой подкладкой, вышитый логотип CORTEIZ."
+    },
+    {
+      "id": 8,
+      "name": "CHROME HEARTS Очки",
+      "category": "Аксессуары",
+      "price": 199.00,
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#111111",
+          "img": "/eight.jpg"
+        }
+      ],
+      "img": "/eight.jpg",  
+      "sizes": [
+        "ONE SIZE"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "material": "Ацетат, металлический декор",
+      "description": "Чёрная оправа с серебряным декором в виде лилий и крестов."
+    },
+    {
+      "id": 9,
+      "name": "CALIFORNIA Худи",
+      "category": "Худи",
+      "price": 119,
+      "colors": [
+        {
+          "name": "Серый",
+          "hex": "#a3a3a3",
+          "img": "/nine.jpg"
+        }
+      ],
+      "img": "/nine.jpg",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "material": "Футер с начёсом, 360 г/м²",
+      "description": "Серое худи с синим принтом CALIFORNIA EST. 1776 San Francisco."
+    },
+    {
+      "id": 10,
+      "name": "AXSERY Drop 10",
+      "category": "Худи",
+      "price": 159,
+      "colors": [
+        {
+          "name": "Чёрный",
+          "hex": "#111111",
+          "img": "/tine-dark.jpg"
+        },
+        {
+          "name": "Белый",
+          "hex": "#f5f5f5",
+          "img": "/tine-light.jpg"
+        }
+      ],
+      "img": "/tine-dark.jpg",
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "stock": 20,
+      "cargo": true,
+      "badge": "NEW",
+      "material": "100% хлопок",
+      "description": "Новинка в двух цветах: тёмный и светлый. Название, цену и описание можно изменить в админке."
+    }
+  ],
+  "users": [
+    {
+      "id": "mxke4ca53fpy",
+      "login": "bexryzman09",
+      "name": "Admin",
+      "email": "bexryzman09@gmail.com",
+      "phone": "",
+      "pass": "$2a$10$X0zCq0PrDufKZcqP7M2S0eVjcZUmu4p8Mf2JCT75F7mSinOgH58X6",
+      "role": "admin",
+      "tg": "",
+      "verified": true,
+      "date": "2026-12-12T12:27:48.006Z",
+      "club": false,
+      "discount": 0,
+      "blocked": false
+    },
+    {
+      "id": "mxke4cdjgs5e",
+      "login": "support1",
+      "name": "Оператор 1",
+      "email": "support1@axsery.uz",
+      "phone": "",
+      "pass": "$2a$10$aMv06Rar6qDoJeoPxyGQTuBjzkI2FHCJ.RHTLANEk1M4e0zC1Fwsa",
+      "role": "support",
+      "tg": "7017966153",
+      "verified": true,
+      "date": "2026-12-12T12:27:48.113Z",
+      "club": false,
+      "discount": 0,
+      "blocked": false
+    },
+    {
+      "id": "mxke4cgh9ifz",
+      "login": "support2",
+      "name": "Оператор 2",
+      "email": "support2@axsery.uz",
+      "phone": "",
+      "pass": "$2a$10$GGAvkqeqY.9ydp7KKMDuXukCZAWgBK6CzaOQX74lnDzeqmpuF/X2e",
+      "role": "support",
+      "tg": "5769245221",
+      "verified": true,
+      "date": "2026-12-12T12:27:48.213Z",
+      "club": false,
+      "discount": 0,
+      "blocked": false
+    },
+    {
+      "id": "mxke4cj9s60d",
+      "login": "support3",
+      "name": "Оператор 3",
+      "email": "support3@axsery.uz",
+      "phone": "",
+      "pass": "$2a$10$Yzb0H7gPwq3i8U4Uy6ZdE.OkInj4cSeEHgkXCI.SMdRHjpuWOG84i",
+      "role": "support",
+      "tg": "",
+      "verified": true,
+      "date": "2026-12-12T12:27:48.333Z",
+      "club": false,
+      "discount": 0,
+      "blocked": false
+    }
+  ],
+  "orders": [],
+  "reviews": {},
+  "tickets": [],
+  "notifications": [],
+  "coupons": [
+    {
+      "code": "AXSERY15",
+      "pct": 15,
+      "limit": 0,
+      "uses": 0,
+      "expires": "",
+      "active": true
+    }
+  ],
+  "settings": {
+    "firstOrderPct": 10,
+    "deliveryDays": "8–13",
+    "tgChannel": "https://t.me/",
+    "instagram": "https://instagram.com/",
+    "tgContact": "https://t.me/safge1xz4"
+  },
+  "seedVersion": 4,
+  "currency": "uzs"
+}
