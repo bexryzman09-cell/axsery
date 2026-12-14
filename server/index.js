@@ -65,7 +65,7 @@ const tg = (chat, text) => E.TG_BOT_TOKEN && chat && fetch(`https://api.telegram
 // ---------- Telegram: заказ в бота (товары с фото, цены, промокод, ник, телефон) ----------
 const tgApi = (method, body) => fetch(`https://api.telegram.org/bot${E.TG_BOT_TOKEN}/${method}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then((r) => r.json())
 const tgForm = (method, form) => fetch(`https://api.telegram.org/bot${E.TG_BOT_TOKEN}/${method}`, { method: 'POST', body: form }).then((r) => r.json())
-const orderChats = () => (E.TG_ORDER_CHAT ? [E.TG_ORDER_CHAT] : [...new Set(db.users.filter((u) => u.role !== 'user' && u.tg).map((u) => u.tg))])
+const orderChats = () => (E.TG_ORDER_CHAT ? E.TG_ORDER_CHAT.split(',').map((x) => x.trim()).filter(Boolean) : [...new Set(db.users.filter((u) => u.role !== 'user' && u.tg).map((u) => u.tg))])
 const absUrl = (p) => (/^https?:/.test(p) ? p : `${(E.APP_URL || 'http://localhost:5173').replace(/\/$/, '')}${p}`)
 const sum = (n) => `${Number(n).toLocaleString('ru-RU')} сум`
 const TG_RE = /^[a-z0-9_]{5,32}$/i
