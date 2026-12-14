@@ -1,0 +1,11 @@
+node_modules
+.env
+data.json
+
+@"
+node_modules
+dist
+.env
+server/.env
+server/data.json
+"@ | Set-Content .gitignore
